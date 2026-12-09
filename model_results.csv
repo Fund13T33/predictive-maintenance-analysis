@@ -1,0 +1,4 @@
+model,pr_auc,roc_auc,precision,recall,f1,threshold
+Logistic regression (raw sensors),0.387,0.885,0.373,0.447,0.406,0.871
+Random forest (raw sensors),0.782,0.969,0.829,0.682,0.748,0.559
+Random forest + engineered features,0.871,0.981,0.958,0.8,0.872,0.567
